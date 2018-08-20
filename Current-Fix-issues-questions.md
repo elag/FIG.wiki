@@ -1,0 +1,6 @@
+- Catmandu::MARC seems to have a lot of fixes that look in name like regular fixes:
+  - marc_add vs add_field
+  - marc_copy vs copy_field
+  - marc_replace_all vs replace_all
+  - marc_match vs all_match
+  - Can a new path mechanism created that "understand MARC" and can be used in normal fixes?
