@@ -4,3 +4,26 @@
   - marc_replace_all vs replace_all
   - marc_match vs all_match
   - Can a new path mechanism created that "understand MARC" and can be used in normal fixes?
+- Conditions miss boolean processing. One can write:
+
+```
+if all_match(foo,bar)
+...
+end
+```
+
+but not:
+
+```
+if all_match(foo,bar) || all_match(foo2,bar) 
+...
+end
+```
+
+- Some Fix allow to pass arguments by value and by reference but not all. It would be nice to support
+
+```
+add_field(foo,$.bar)
+```
+
+where $.bar is the value found at the JSON path `bar`
